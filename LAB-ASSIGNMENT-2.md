@@ -105,9 +105,24 @@ If the credentials are valid then the user logs into the account.
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-12%20at%2010.58.30%20PM.png?raw=true)
 
 After successful login it moves to the mashup page.
-We have used the API IBM Watson speech to Text in our project by creating the key.
+We have used the two API'S  Youtube and UClassify.
 
-![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-12%20at%2010.58.33%20PM.png?raw=true
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-12%20at%2010.58.33%20PM.png?raw=true)
+
+Youtube API is used to get the top 50 videos based on views.
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/youtube.png?raw=true)
+
+UClassify API is used to displays the positive and negative percent of the word entered.
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Uclassify.png?raw=true)
+
+Test Cases :
+
+
+
+
+
 
 **Conclusion :**
 
