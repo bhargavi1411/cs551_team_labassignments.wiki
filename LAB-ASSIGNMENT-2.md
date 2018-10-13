@@ -29,7 +29,7 @@ Make an Android application that has
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/Android%20Screenshots/app.module.PNG?raw=true)
 
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/Android%20Screenshots/main.PNG?raw=true)
-### PROCEDURE:
+### OUTPUT SCREENSHOTS :
 1. FIRST WE CREATE AN ANDROID APPLICATION WITH LOGIN AND SIGNUP PAGES.
 
 SIGNUP PAGE:
@@ -75,7 +75,7 @@ Code Screenshots:
 
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-13%20at%2012.06.36%20AM.png?raw=true)
 
-Screenshots : 
+### Output Screenshots : 
 
 First we create an ionic application with login and signup pages
 
