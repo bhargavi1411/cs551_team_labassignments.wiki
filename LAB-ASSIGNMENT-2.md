@@ -53,3 +53,5 @@ Screenshots :
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-12%20at%2010.57.57%20PM.png?raw=true)
 
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-12%20at%2010.58.20%20PM.png?raw=true)
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-12%20at%2010.58.30%20PM.png?raw=true)
