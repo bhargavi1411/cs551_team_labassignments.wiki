@@ -10,17 +10,17 @@ Class id : 32
 ### Assignment Description :
 ### PART 1 : 
 
-TASK:
+OBJECTIVE:
 
-Create an Android app that has
+Make an Android application that has 
 
-1.Login Page
+1.Login Page 
 
 2.Register Page 
 
-3.Home Page that uses an Android feature and a knowledge service. 
+3.Home Page that uses an Android highlight and an information benefit. 
 
-4.The app also makes use of Firebase for OAuth services for login, and for real-time storage.
+4.The application additionally makes utilization of Firebase for OAuth administrations for login, and for constant stockpiling.
 
 ### PROCEDURE:
 
