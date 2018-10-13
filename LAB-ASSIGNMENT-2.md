@@ -22,20 +22,10 @@ Make an Android application that has
 
 4.The application additionally makes utilization of Firebase for OAuth administrations for login, and for constant stockpiling.
 
+### CODE SCREENSHOTS:
+
+
 ### PROCEDURE:
-
-### CODE SCREENSHOTS
-
-![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-13%20at%2012.06.13%20AM.png?raw=true)
-
-![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-13%20at%2012.06.20%20AM.png?raw=true)
-
-![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-13%20at%2012.06.24%20AM.png?raw=true)
-
-![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-13%20at%2012.06.27%20AM.png?raw=true)
-
-![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-13%20at%2012.06.36%20AM.png?raw=true)
-
 1. FIRST WE CREATE AN ANDROID APPLICATION WITH LOGIN AND SIGNUP PAGES.
 
 SIGNUP PAGE:
