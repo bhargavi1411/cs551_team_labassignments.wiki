@@ -24,6 +24,10 @@ Make an Android application that has
 
 ### PROCEDURE:
 
+### CODE SCREENSHOTS
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-13%20at%2012.06.13%20AM.png?raw=true)
+
 1. FIRST WE CREATE AN ANDROID APPLICATION WITH LOGIN AND SIGNUP PAGES.
 
 SIGNUP PAGE:
