@@ -7,6 +7,9 @@ Class id : 6
 
 Class id : 32
 
+Youtube Link:
+https://www.youtube.com/channel/UC0K-Sb2VDnbMtyOiu-PlLNg?view_as=subscriber
+
 ### Assignment Description :
 ### PART 1 : 
 
