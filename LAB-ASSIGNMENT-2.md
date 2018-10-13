@@ -28,9 +28,14 @@ Make an Android application that has
 
 SIGNUP PAGE:
 
+The signup page consists of Fullname, Email and Password attributes.
+If the credentials are valid then account is created.
+
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/Android%20Screenshots/signup.JPG?raw=true)
 
 LOGIN PAGE:
+
+The login page consists of Email and password attributes.
 
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/Android%20Screenshots/login.JPG?raw=true)
 
