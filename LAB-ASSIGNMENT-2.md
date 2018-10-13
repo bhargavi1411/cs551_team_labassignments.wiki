@@ -24,11 +24,11 @@ Make an Android application that has
 
 ### CODE SCREENSHOTS:
 
-![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/Android%20Screenshots/Task1.PNG?raw=true)
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/Android%20Screenshots/API%20task1.PNG?raw=true)
 
-![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/Android%20Screenshots/app.module.PNG?raw=true)
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/Android%20Screenshots/task.1.PNG?raw=true)s
 
-![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/Android%20Screenshots/main.PNG?raw=true)
+
 ### OUTPUT SCREENSHOTS :
 1. FIRST WE CREATE AN ANDROID APPLICATION WITH LOGIN AND SIGNUP PAGES.
 
