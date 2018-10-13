@@ -69,6 +69,18 @@ Create an ionic application having
 
 4.Performance
 
+Code Screenshots:
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-13%20at%2012.06.13%20AM.png?raw=true)
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-13%20at%2012.06.20%20AM.png?raw=true)
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-13%20at%2012.06.24%20AM.png?raw=true)
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-13%20at%2012.06.27%20AM.png?raw=true)
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-13%20at%2012.06.36%20AM.png?raw=true)
+
 Screenshots : 
 
 First we create an ionic application with login and signup pages
