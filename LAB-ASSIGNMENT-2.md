@@ -39,3 +39,7 @@ Create an ionic application having
 3.Plugin 
 
 4.Performance
+
+Screenshots : 
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-12%20at%2010.58.39%20PM.png?raw=true)
