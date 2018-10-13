@@ -104,6 +104,16 @@ If the credentials are valid then the user logs into the account.
 
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-12%20at%2010.58.30%20PM.png?raw=true)
 
-After succesfull login it moves to the mashup page.
+After successful login it moves to the mashup page.
+We have used the API IBM Watson speech to Text in our project by creating the key.
 
-![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-12%20at%2010.58.33%20PM.png?raw=true)
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-12%20at%2010.58.33%20PM.png?raw=true
+
+**Conclusion :**
+
+We have learnt how to create some sample web applications using Ionic and Android along with how to connect to database using firebase for authentication.
+
+**References :**
+
+* Class Tutorial
+* ICP -7
