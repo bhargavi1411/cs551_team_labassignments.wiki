@@ -36,6 +36,9 @@ LOGIN PAGE:
 
 FIREBASE ACCOUNT:
 
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/Android%20Screenshots/firebase1.JPG?raw=true)
+
+
 ### PART II:
 
 TASK:
