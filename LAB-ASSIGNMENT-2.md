@@ -24,7 +24,7 @@ Make an Android application that has
 
 ### PROCEDURE:
 
-1. FIRST WE CREATE AN ANDROID APPLICATION
+1. FIRST WE CREATE AN ANDROID APPLICATION.
 
 ### PART II:
 
@@ -42,18 +42,33 @@ Create an ionic application having
 
 Screenshots : 
 
+First we create an ionic application with login and signup pages
+
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-12%20at%2010.54.30%20PM.png?raw=true)
+
+The signup page consists of Username, First name, Last name,Password attributes.
 
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-12%20at%2010.54.46%20PM.png?raw=true)
 
+When the user enters all the credentials correctly account is created.
+
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-12%20at%2010.57.31%20PM.png?raw=true)
+
+When account is created then it moves to the mashup page.
 
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-12%20at%2010.57.38%20PM.png?raw=true)
 
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-12%20at%2010.57.57%20PM.png?raw=true)
 
+This application consists of login page.
+The user has to enter username and password.
+
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-12%20at%2010.58.20%20PM.png?raw=true)
 
+If the credentials are valid then the user logs into the account.
+
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-12%20at%2010.58.30%20PM.png?raw=true)
+
+After succesfull login it moves to the mashup page.
 
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/screenshots/Screen%20Shot%202018-10-12%20at%2010.58.33%20PM.png?raw=true)
