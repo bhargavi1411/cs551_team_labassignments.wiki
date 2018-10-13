@@ -24,6 +24,7 @@ Make an Android application that has
 
 ### CODE SCREENSHOTS:
 
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/Android%20Screenshots/Task1.PNG?raw=true)
 
 ### PROCEDURE:
 1. FIRST WE CREATE AN ANDROID APPLICATION WITH LOGIN AND SIGNUP PAGES.
