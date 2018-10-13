@@ -119,9 +119,11 @@ UClassify API is used to displays the positive and negative percent of the word 
 
 Test Cases :
 
+Please find below the screenshot for testing of both Login and Register functionality for both Android and Ionic
 
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/Android%20Screenshots/Testcase1.PNG?raw=true)
 
-
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/Android%20Screenshots/TESTCASE2.PNG?raw=true)
 
 
 **Conclusion :**
