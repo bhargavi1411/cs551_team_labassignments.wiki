@@ -50,9 +50,12 @@ Code screenshots for login page
 
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.49.15%20PM.png?raw=true)
 
+Code Screenshot for Register Page
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.52.55%20PM.png?raw=true)
 
+Here we have used Four Square API.
 
-
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.42.35%20PM.png?raw=true)
 ### Output Screenshots : 
 
 First we create an ionic application with login and signup pages
