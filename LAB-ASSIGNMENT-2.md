@@ -45,13 +45,15 @@ Create an ionic application having
 Here first we are creating a login and register pages.
 If the user already has an account he can successfully login, otherwise they have to register to login.
 
-Code screenshots for login page
+### Code screenshots for login page
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.49.06%20PM.png?raw=true)
 
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.49.15%20PM.png?raw=true)
 
-Code Screenshot for Register Page
+### Code Screenshot for Register Page
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.52.55%20PM.png?raw=true)
+
+### Code Screenshot for FourSquare API
 
 Here we have used Four Square API.
 The FourSquare API provides real time access to places, user-specific locations.It also provides location based experiences with diverse information about venues, users and check-ins.
@@ -59,7 +61,6 @@ For this this assignment we use the Foursquare API to extract the places request
 To access the FourSquare API first we have to create an account.
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.42.35%20PM.png?raw=true)
 
-### Code Screenshot for FourSquare API
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.32.22%20PM.png?raw=true)
 
 ### Code Screenshots for Barcode Detector
@@ -71,26 +72,35 @@ When the user enters the bar code value it generates the values associated with 
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.31.33%20PM.png?raw=true)
 
 ### Output Screenshots : 
+### Output Screenshot for Login Page
+The login page consists of username and password fields.
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.29.57%20PM.png?raw=true)
 
-First we create an ionic application with login and signup pages
+The user has to enter the username and password in those corresponding fields.
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.29.52%20PM.png?raw=true)
+
+If the username and password credentials are valid then it displays a alert message saying login succeesfull.
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.30.45%20PM.png?raw=true)
+
+If the credentials are not valid then it displays an alert message saying incorrect username or password.
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.31.10%20PM.png?raw=true)
+
+### Code Screenshots for Register page
+The Register page consists of First name, Last name,Email Id,Password,Confirm password attributes.
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.30.01%20PM.png?raw=true)
+
+Here the user has to enter all those fields to register successfully.
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.30.30%20PM.png?raw=true)
 
 
 
-The signup page consists of Username, First name, Last name,Password attributes.
-
-
-
-When the user enters all the credentials correctly account is created.
-
-
-
-When account is created then it moves to the mashup page.
 
 
 
 
 
-If the credentials are valid then the user logs into the account.
+
 
 
 
