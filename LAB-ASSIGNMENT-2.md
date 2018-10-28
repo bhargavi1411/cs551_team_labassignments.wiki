@@ -7,9 +7,9 @@ Class id : 6
 
 Class id : 32
 
-### PART 1 : 
+## ### PART 1 : 
 
-OBJECTIVE:
+**OBJECTIVE:**
 
 To create an android application with Login and Register functionality using firebase authentication and also to implemet the following Activities and Features.
 
@@ -21,11 +21,67 @@ To create an android application with Login and Register functionality using fir
 
 We have created this project in Android Studio with name "Android Application'. We have created the java classes for Login Activity, Register Activity, HomePage Activity, Camera Activity and FlashLight Activities.
 
-* LoginActivity class contains code for Login functionality. Code is as follows :
+* LoginActivity class which contains code for Login functionality. Code is as follows :
 
 ![](https://github.com/BinduMadamanchi/CS5551_team9-2_labassignments/blob/master/Lab%20Assignment%20-%202/Documentation/LoginActivity.PNG?raw=true)
 
+From the screenshots we could also see that we have written code for error messages and validation messages in LoginActivity class accordingly. Once user login into the application, after validating the credentials will be navigated to HomePage which contains camera and Flash Light features along with SignOut Option.
 
+* RegisterActivity class which contains code for Login functionality. Code is as follows :
+
+![](https://github.com/BinduMadamanchi/CS5551_team9-2_labassignments/blob/master/Lab%20Assignment%20-%202/Documentation/RegisterActivityclass%20code.PNG?raw=true)
+
+Here also we have kept validation message that email and password fields should not be empty. And the RegisterActivity page also will navigate to HomePage once user registers for the application.
+
+* HomePageActivity class which contains code for Camera, FlashLight and Signout functionalities. Code is as follows :
+
+![](https://github.com/BinduMadamanchi/CS5551_team9-2_labassignments/blob/master/Lab%20Assignment%20-%202/Documentation/HomeActivity%20code.PNG?raw=true)
+
+* CameraActivity class which contains code for Camera functionality. Code is as follows :
+
+![](https://github.com/BinduMadamanchi/CS5551_team9-2_labassignments/blob/master/Lab%20Assignment%20-%202/Documentation/Cameracode1.PNG?raw=true)
+
+![](https://github.com/BinduMadamanchi/CS5551_team9-2_labassignments/blob/master/Lab%20Assignment%20-%202/Documentation/cameracode2.PNG?raw=true)
+
+* FlashLightActivity class contains code for FlashLight Activity. code is as follows :
+
+![](https://github.com/BinduMadamanchi/CS5551_team9-2_labassignments/blob/master/Lab%20Assignment%20-%202/Documentation/FlashLight%20code1.PNG?raw=true)
+
+![](https://github.com/BinduMadamanchi/CS5551_team9-2_labassignments/blob/master/Lab%20Assignment%20-%202/Documentation/flashlight%20Code2.PNG?raw=true)
+
+We have also created our Project in firebase to generate keys. we have created our app in firebase by giving the package page of our project. Based on that we have keys generated into google-services.json file,which we have downloaded and copied into our android project.
+
+We have also added the dependencies from firebase into our android code.
+
+![](https://github.com/BinduMadamanchi/CS5551_team9-2_labassignments/blob/master/Lab%20Assignment%20-%202/Documentation/Firebase%20dependencies.PNG?raw=true)
+
+These are the depencies that we have added in gradle from firebase :
+
+![](https://github.com/BinduMadamanchi/CS5551_team9-2_labassignments/blob/master/Lab%20Assignment%20-%202/Documentation/dependenciesingradle.PNG?raw=true)
+
+And these are the access permissions that we have added in manifeset.xml file.
+
+![](https://github.com/BinduMadamanchi/CS5551_team9-2_labassignments/blob/master/Lab%20Assignment%20-%202/Documentation/camera%20access%20permissions%20code.PNG?raw=true)
+
+**Output Screenshots: **
+
+**Login Page:**
+
+![](https://github.com/BinduMadamanchi/CS5551_team9-2_labassignments/blob/master/Lab%20Assignment%20-%202/Documentation/LoginOutput.PNG?raw=true)
+
+**Home Page: **
+
+![](https://github.com/BinduMadamanchi/CS5551_team9-2_labassignments/blob/master/Lab%20Assignment%20-%202/Documentation/Homepage.PNG?raw=true)
+
+**Camera Functionality :**
+
+![](https://github.com/BinduMadamanchi/CS5551_team9-2_labassignments/blob/master/Lab%20Assignment%20-%202/Documentation/CameraOutput.PNG?raw=true)
+
+**Flash Light Functionality :**
+
+![](https://github.com/BinduMadamanchi/CS5551_team9-2_labassignments/blob/master/Lab%20Assignment%20-%202/Documentation/Flashlightoutput.PNG?raw=true)
+
+Functionality for signout is shown in video.
 
 
 **GitHub URL :**
@@ -35,7 +91,9 @@ We have created this project in Android Studio with name "Android Application'. 
 **Video Link for Part -1 :**
 
 [Part - I Android Application Video](https://drive.google.com/drive/folders/1TCzwr7bMFTuO4pRt_m6XLAzyxR-kPJMN?usp=sharing)
-### PART II:
+
+
+## ### PART II:
 
 TASK:
 
