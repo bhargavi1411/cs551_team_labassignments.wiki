@@ -54,8 +54,22 @@ Code Screenshot for Register Page
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.52.55%20PM.png?raw=true)
 
 Here we have used Four Square API.
-
+The FourSquare API provides real time access to places, user-specific locations.It also provides location based experiences with diverse information about venues, users and check-ins.
+For this this assignment we use the Foursquare API to extract the places requested by the user.
+To access the FourSquare API first we have to create an account.
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.42.35%20PM.png?raw=true)
+
+### Code Screenshot for FourSquare API
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.32.22%20PM.png?raw=true)
+
+### Code Screenshots for Barcode Detector
+We have also used barcode detector.
+The user has to either scan or enter the barcode value.
+When the user enters the bar code value it generates the values associated with the barcode.
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.31.41%20PM.png?raw=true)
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.31.33%20PM.png?raw=true)
+
 ### Output Screenshots : 
 
 First we create an ionic application with login and signup pages
