@@ -104,6 +104,8 @@ Here the user has to enter all those fields to register successfully.
 
 
 ### Screenshots for Barcode Detector
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%207.28.22%20PM%202.png?raw=true)
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%205.48.08%20PM.png?raw=true)
 
 
