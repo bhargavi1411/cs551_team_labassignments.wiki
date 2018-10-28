@@ -188,7 +188,7 @@ When the user enters the barcode value, it displays the name of the item, price 
 
 We have learnt how to create some sample web applications using Ionic and Android along with how to connect to database using firebase for authentication.
 
-Youtube Link:
+**Youtube Link for Part-2 (Ionic Part) :**
 
 Ionic Video Link:https://youtu.be/9_MSJWvWpYA
 
