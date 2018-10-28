@@ -7,25 +7,34 @@ Class id : 6
 
 Class id : 32
 
-Youtube Link:
-Ionic Video Link:https://youtu.be/9_MSJWvWpYA
-
-### Assignment Description :
 ### PART 1 : 
 
 OBJECTIVE:
 
-Make an Android application that has 
+To create an android application with Login and Register functionality using firebase authentication and also to implemet the following Activities and Features.
 
-1.Login Page 
+*  To use Machine Learning API in Home Activity( We have used Flash Light feature using  GoogleML API)
 
-2.Register Page 
+*  Include any of the smart phone hardware features like Sensors/Camera/Media/Connectivity/Maps etc.
 
-3.Home Page that uses an Android highlight and an information benefit. 
+**Project Description for Part -I (Android Application) :**
 
-4.The application additionally makes utilization of Firebase for OAuth administrations for login, and for constant stockpiling.
+We have created this project in Android Studio with name "Android Application'. We have created the java classes for Login Activity, Register Activity, HomePage Activity, Camera Activity and FlashLight Activities.
+
+* LoginActivity class contains code for Login functionality. Code is as follows :
+
+![](https://github.com/BinduMadamanchi/CS5551_team9-2_labassignments/blob/master/Lab%20Assignment%20-%202/Documentation/LoginActivity.PNG?raw=true)
 
 
+
+
+**GitHub URL :**
+
+[GitHub URL for Part - 1](https://github.com/BinduMadamanchi/CS5551_team9-2_labassignments/tree/master/Lab%20Assignment%20-%202)
+
+**Video Link for Part -1 :**
+
+[Part - I Android Application Video](https://drive.google.com/drive/folders/1TCzwr7bMFTuO4pRt_m6XLAzyxR-kPJMN?usp=sharing)
 ### PART II:
 
 TASK:
@@ -121,7 +130,12 @@ When the user enters the barcode value, it displays the name of the item, price 
 
 We have learnt how to create some sample web applications using Ionic and Android along with how to connect to database using firebase for authentication.
 
+Youtube Link:
+
+Ionic Video Link:https://youtu.be/9_MSJWvWpYA
+
 **References :**
 
-* Class Tutorial
+* https://www.youtube.com/watch?v=T0273WiUQPI&feature=youtu.be
+* https://www.youtube.com/watch?v=VFS-wfz9Nb4&t=194s
 * ICP -7
