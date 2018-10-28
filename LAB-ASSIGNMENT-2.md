@@ -95,8 +95,13 @@ Here the user has to enter all those fields to register successfully.
 
 ### Output Screenshots for FourSquare API
 
+This page consists of two text fields city and search keyword.
+The search keyword can be anything like school, hotel etc..
+The user has to enter those fields.
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.29.15%20PM.png?raw=true)
 
+Here the user enters the search keyword as school and city name as kansas city.
+It displays the schools in the kansas city along with the location of the schools.
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.29.30%20PM.png?raw=true)
 
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.29.36%20PM.png?raw=true)
@@ -104,16 +109,13 @@ Here the user has to enter all those fields to register successfully.
 
 
 ### Screenshots for Barcode Detector
-
+We have also used the barcode detector.
+The user had to enter the barcode value.
+When the user enters the barcode value it displays the details associated with the barcode value.
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%207.28.22%20PM%202.png?raw=true)
+
+When the user enters the barcode value, it displays the name of the item, price and description of the item.
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%205.48.08%20PM.png?raw=true)
-
-
-
-
-
-
-
 
 **Conclusion :**
 
