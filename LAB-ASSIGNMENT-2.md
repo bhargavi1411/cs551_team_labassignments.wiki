@@ -7,7 +7,7 @@ Class id : 6
 
 Class id : 32
 
-**## PART-I**
+**PART-I**
 
 **OBJECTIVE:**
 
