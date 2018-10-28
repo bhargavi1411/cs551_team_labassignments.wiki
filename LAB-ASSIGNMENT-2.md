@@ -93,10 +93,18 @@ Here the user has to enter all those fields to register successfully.
 
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.30.30%20PM.png?raw=true)
 
+### Output Screenshots for FourSquare API
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.29.15%20PM.png?raw=true)
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.29.30%20PM.png?raw=true)
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%206.29.36%20PM.png?raw=true)
 
 
 
-
+### Screenshots for Barcode Detector
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/ionic%20documentation/Screen%20Shot%202018-10-27%20at%205.48.08%20PM.png?raw=true)
 
 
 
