@@ -1,16 +1,21 @@
+**Team Member - 1**
 ### Name : Bhargavi Saipoojitha Chennupati
 ### Class Id: 6
+**Team Member - 2** 
 ### Name : Naga Bindu Madamanchi
 ### Class Id: 32
 
 ### Task
 
-Create a client-server application having
+**Aim :**  To Create a client-server application having :
 
-1.DatabaseCreate MongoDB collections related to your project. 
+ * To use MongoDB for Registration and Login Pages. 
 
-2.Home pageUse custom REST services for CRUD operation in MongoDB for one of the use cases related to your project.
+ * Home pageUse custom REST services for CRUD operation in MongoDB.
 
-3.Node Module Use at least one useful node module related to your project.
+ * To Node Module Use at least one useful node module in our project
 
-4.User Interface: Application should have good UI/UX
+ * And finally to deploy our project on to the Heroku cloud.
+
+
+
