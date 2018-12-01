@@ -16,7 +16,38 @@
  * To Node Module Use at least one useful node module in our project
 
  * And finally to deploy our project on to the Heroku cloud.
-### Step:1 Registration and Login page:
 
+### Code Screenshots
 
+### Code for Register and Login Pages
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/CS5551-LAB3/documentation/Screen%20Shot%202018-12-01%20at%202.24.45%20PM.png?raw=true)
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/CS5551-LAB3/documentation/Screen%20Shot%202018-12-01%20at%202.25.08%20PM.png?raw=true)
+
+### MongoDB Code
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/CS5551-LAB3/documentation/Screen%20Shot%202018-12-01%20at%202.26.08%20PM.png?raw=true)
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/CS5551-LAB3/documentation/Screen%20Shot%202018-12-01%20at%202.26.21%20PM.png?raw=true)
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/CS5551-LAB3/documentation/Screen%20Shot%202018-12-01%20at%202.26.32%20PM.png?raw=true)
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/CS5551-LAB3/documentation/Screen%20Shot%202018-12-01%20at%202.26.42%20PM.png?raw=true)
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/CS5551-LAB3/documentation/Screen%20Shot%202018-12-01%20at%202.26.49%20PM.png?raw=true)
+
+### Output Screenshots
+
+### Register Page
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/CS5551-LAB3/documentation/Screen%20Shot%202018-12-01%20at%202.41.33%20PM.png?raw=true)
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/CS5551-LAB3/documentation/Screen%20Shot%202018-12-01%20at%2012.33.44%20PM.png?raw=true)
+
+### Login Page
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/CS5551-LAB3/documentation/Screen%20Shot%202018-12-01%20at%2012.35.45%20PM%20copy.png?raw=true)
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/CS5551-LAB3/documentation/Screen%20Shot%202018-12-01%20at%202.42.06%20PM.png?raw=true)
 
