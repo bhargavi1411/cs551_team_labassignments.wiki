@@ -47,6 +47,8 @@
 
 ### Login Page
 
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/CS5551-LAB3/documentation/Screen%20Shot%202018-12-01%20at%202.44.57%20PM.png?raw=true)
+
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/CS5551-LAB3/documentation/Screen%20Shot%202018-12-01%20at%2012.35.45%20PM%20copy.png?raw=true)
 
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/CS5551-LAB3/documentation/Screen%20Shot%202018-12-01%20at%202.42.06%20PM.png?raw=true)
