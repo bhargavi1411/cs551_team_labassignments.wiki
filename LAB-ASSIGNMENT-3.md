@@ -55,6 +55,10 @@
 
 ### CRUD Operations
 
+User can specify any object name from the predicted objects to retrieve data from mongodb User can click on delete button to delete any object from mongodb.
+
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/CS5551-LAB3/documentation/Screen%20Shot%202018-12-01%20at%202.53.19%20PM.png?raw=true)
 
+User can update any objects name in mongodb database by clicking on update button.
+ 
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/CS5551-LAB3/documentation/Screen%20Shot%202018-12-01%20at%202.53.37%20PM.png?raw=true)
