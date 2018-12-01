@@ -53,3 +53,8 @@
 
 ![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/CS5551-LAB3/documentation/Screen%20Shot%202018-12-01%20at%202.42.06%20PM.png?raw=true)
 
+### CRUD Operations
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/CS5551-LAB3/documentation/Screen%20Shot%202018-12-01%20at%202.53.19%20PM.png?raw=true)
+
+![](https://github.com/bhargavi1411/cs551_team_labassignments/blob/master/CS5551-LAB3/documentation/Screen%20Shot%202018-12-01%20at%202.53.37%20PM.png?raw=true)
